@@ -1,7 +1,7 @@
 # Hola, soy Jose Gregorio Chacin 👋
 
-Desarrollador **Fullstack** autodidacta con 2 años de aprendizaje independiente.  
-Construyo apps web y móviles con React, Node.js y MongoDB.  
+Desarrollador **Fullstack** autodidacta con 2 años de aprendizaje independiente.
+Construyo apps web y móviles con React, Node.js y MongoDB.
 Basado en Chile 🇨🇱 — abierto a oportunidades remotas.
 
 ---
@@ -28,6 +28,12 @@ App de películas y series con React Native + Expo usando la API de TMDB. Deploy
 ### ❤️ [App Joseito](https://github.com/chcinriverajoseg/app-joseito)
 App social tipo Tinder con autenticación JWT, chat en tiempo real con Socket.io y lógica de matches en MongoDB.
 
+### 🖥️ [ChacinPOS](https://github.com/chcinriverajoseg/chacinpos-frontend)
+Sistema de punto de venta (POS) para pequeños comercios chilenos. Frontend en React + Vite + Tailwind, backend en Node.js + Express + PostgreSQL.
+
+### 💻 [ChacinPC](https://github.com/chcinriverajoseg/chacinpc)
+Sitios web para clientes independientes, incluyendo una landing page con pedidos vía WhatsApp para el cliente Mercado de las Carnes.
+
 ### 🍔 [Callejeros Burger](https://github.com/chcinriverajoseg/callejeros-burger)
 App de pedidos online para restaurante con interfaz moderna en JavaScript.
 
@@ -39,5 +45,3 @@ Plataforma gastronómica con experiencia de pedido rápida y diseño atractivo.
 ## 📫 Contacto
 
 ¿Tienes un proyecto o una oportunidad? ¡Hablemos!
-
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github)](https://github.com/chcinriverajoseg)
